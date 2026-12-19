@@ -1,0 +1,11 @@
+name: macOS keyboard
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  keyboard:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - run: swift test
+      - run: ./build.sh

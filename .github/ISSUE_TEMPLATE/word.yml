@@ -1,0 +1,23 @@
+name: Khmer spelling
+description: Suggest a missing word or a better ranking.
+title: "[Dictionary] "
+body:
+  - type: input
+    id: latin
+    attributes:
+      label: Latin spelling
+      placeholder: srolanh
+    validations:
+      required: true
+  - type: input
+    id: khmer
+    attributes:
+      label: Expected Khmer
+      placeholder: ស្រឡាញ់
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Meaning, other spellings or a short invented example
+      description: Please keep real conversations private.
